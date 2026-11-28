@@ -16,6 +16,9 @@ class MainApp extends StatefulWidget {
   State<MainApp> createState() => _MainAppState();
 }
 
+
+// The main application state that manages authentication and navigation.
+
 class _MainAppState extends State<MainApp> {
   final _auth = AuthController();
 
